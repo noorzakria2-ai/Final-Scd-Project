@@ -18,3 +18,4 @@ const pool = mysql.createPool({
 
 // Export the pool so other files can use it
 module.exports = pool.promise(); // .promise() lets us use async/await
+print("Noor")
